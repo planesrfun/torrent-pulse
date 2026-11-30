@@ -1,10 +1,10 @@
 {
-  "published_utc": "2026-11-30T04:50:03Z",
+  "published_utc": "2026-11-30T04:55:02Z",
   "schema_version": 1,
-  "snapshot_utc": "2026-11-30T04:50:03Z",
+  "snapshot_utc": "2026-11-30T04:55:02Z",
   "speeds": {
     "download_kib_s": 0,
-    "upload_kib_s": 170
+    "upload_kib_s": 88
   },
   "totals": {
     "completed": 106,
