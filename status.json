@@ -1,18 +1,67 @@
 {
-  "published_utc": "2026-12-02T19:00:02Z",
+  "published_utc": "2026-12-02T19:05:01Z",
   "schema_version": 1,
-  "snapshot_utc": "2026-12-02T19:00:02Z",
+  "snapshot_utc": "2026-12-02T19:05:01Z",
   "speeds": {
-    "download_kib_s": 0,
-    "upload_kib_s": 420
+    "download_kib_s": 47871,
+    "upload_kib_s": 8621
   },
   "totals": {
     "completed": 107,
-    "downloading": 0,
-    "incomplete": 0,
-    "queued": 0,
+    "downloading": 5,
+    "incomplete": 6,
+    "queued": 1,
     "seeding": 105,
-    "total": 107
+    "total": 113
   },
-  "transfers": []
+  "transfers": [
+    {
+      "download_kib_s": 20988,
+      "eta_seconds": 127,
+      "label": "Downloading 1",
+      "progress_percent": 29.0,
+      "state": "downloading",
+      "upload_kib_s": 2718
+    },
+    {
+      "download_kib_s": 9285,
+      "eta_seconds": 253,
+      "label": "Downloading 2",
+      "progress_percent": 16.8,
+      "state": "downloading",
+      "upload_kib_s": 1597
+    },
+    {
+      "download_kib_s": 8280,
+      "eta_seconds": 336,
+      "label": "Downloading 3",
+      "progress_percent": 13.5,
+      "state": "downloading",
+      "upload_kib_s": 2214
+    },
+    {
+      "download_kib_s": 6447,
+      "eta_seconds": 442,
+      "label": "Downloading 4",
+      "progress_percent": 10.9,
+      "state": "downloading",
+      "upload_kib_s": 609
+    },
+    {
+      "download_kib_s": 2872,
+      "eta_seconds": 1411,
+      "label": "Downloading 5",
+      "progress_percent": 3.8,
+      "state": "downloading",
+      "upload_kib_s": 1483
+    },
+    {
+      "download_kib_s": 0,
+      "eta_seconds": null,
+      "label": "Waiting 1",
+      "progress_percent": 0.0,
+      "state": "waiting",
+      "upload_kib_s": 0
+    }
+  ]
 }
