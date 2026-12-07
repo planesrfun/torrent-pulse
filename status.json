@@ -1,67 +1,51 @@
 {
-  "published_utc": "2026-12-07T08:20:02Z",
+  "published_utc": "2026-12-07T08:25:03Z",
   "schema_version": 1,
-  "snapshot_utc": "2026-12-07T08:20:02Z",
+  "snapshot_utc": "2026-12-07T08:25:03Z",
   "speeds": {
-    "download_kib_s": 691,
-    "upload_kib_s": 3778
+    "download_kib_s": 8463,
+    "upload_kib_s": 26664
   },
   "totals": {
-    "completed": 113,
-    "downloading": 1,
-    "incomplete": 6,
-    "queued": 5,
-    "seeding": 111,
+    "completed": 115,
+    "downloading": 5,
+    "incomplete": 4,
+    "queued": 0,
+    "seeding": 113,
     "total": 119
   },
   "transfers": [
     {
-      "download_kib_s": 691,
-      "eta_seconds": 535,
+      "download_kib_s": 7990,
+      "eta_seconds": 53,
       "label": "Downloading 1",
-      "progress_percent": 17.8,
+      "progress_percent": 51.0,
       "state": "downloading",
-      "upload_kib_s": 1034
+      "upload_kib_s": 16882
     },
     {
-      "download_kib_s": 0,
-      "eta_seconds": null,
-      "label": "Waiting 1",
-      "progress_percent": 0.0,
-      "state": "waiting",
-      "upload_kib_s": 0
+      "download_kib_s": 342,
+      "eta_seconds": 247,
+      "label": "Downloading 2",
+      "progress_percent": 38.8,
+      "state": "downloading",
+      "upload_kib_s": 713
     },
     {
-      "download_kib_s": 0,
-      "eta_seconds": null,
-      "label": "Waiting 2",
-      "progress_percent": 0.0,
-      "state": "waiting",
-      "upload_kib_s": 0
+      "download_kib_s": 13,
+      "eta_seconds": 171,
+      "label": "Downloading 3",
+      "progress_percent": 57.6,
+      "state": "downloading",
+      "upload_kib_s": 1956
     },
     {
-      "download_kib_s": 0,
-      "eta_seconds": null,
-      "label": "Waiting 3",
-      "progress_percent": 0.0,
-      "state": "waiting",
-      "upload_kib_s": 0
-    },
-    {
-      "download_kib_s": 0,
-      "eta_seconds": null,
-      "label": "Waiting 4",
-      "progress_percent": 0.0,
-      "state": "waiting",
-      "upload_kib_s": 0
-    },
-    {
-      "download_kib_s": 0,
-      "eta_seconds": null,
-      "label": "Waiting 5",
-      "progress_percent": 0.0,
-      "state": "waiting",
-      "upload_kib_s": 0
+      "download_kib_s": 2,
+      "eta_seconds": 6533,
+      "label": "Downloading 4",
+      "progress_percent": 21.5,
+      "state": "downloading",
+      "upload_kib_s": 113
     }
   ]
 }
