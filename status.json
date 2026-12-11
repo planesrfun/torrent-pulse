@@ -1,18 +1,83 @@
 {
-  "published_utc": "2026-12-11T14:25:02Z",
+  "published_utc": "2026-12-11T14:30:03Z",
   "schema_version": 1,
-  "snapshot_utc": "2026-12-11T14:25:02Z",
+  "snapshot_utc": "2026-12-11T14:30:03Z",
   "speeds": {
-    "download_kib_s": 0,
-    "upload_kib_s": 687
+    "download_kib_s": 15766,
+    "upload_kib_s": 3160
   },
   "totals": {
     "completed": 120,
-    "downloading": 0,
-    "incomplete": 0,
-    "queued": 0,
+    "downloading": 5,
+    "incomplete": 10,
+    "queued": 5,
     "seeding": 118,
-    "total": 120
+    "total": 130
   },
-  "transfers": []
+  "transfers": [
+    {
+      "download_kib_s": 10072,
+      "eta_seconds": 452,
+      "label": "Downloading 1",
+      "progress_percent": 10.4,
+      "state": "downloading",
+      "upload_kib_s": 165
+    },
+    {
+      "download_kib_s": 3556,
+      "eta_seconds": 1259,
+      "label": "Downloading 2",
+      "progress_percent": 3.0,
+      "state": "downloading",
+      "upload_kib_s": 0
+    },
+    {
+      "download_kib_s": 2385,
+      "eta_seconds": 4388,
+      "label": "Downloading 3",
+      "progress_percent": 1.3,
+      "state": "downloading",
+      "upload_kib_s": 2226
+    },
+    {
+      "download_kib_s": 0,
+      "eta_seconds": null,
+      "label": "Downloading 4",
+      "progress_percent": 0.0,
+      "state": "downloading",
+      "upload_kib_s": 0
+    },
+    {
+      "download_kib_s": 0,
+      "eta_seconds": null,
+      "label": "Downloading 5",
+      "progress_percent": 0.0,
+      "state": "downloading",
+      "upload_kib_s": 0
+    },
+    {
+      "download_kib_s": 0,
+      "eta_seconds": null,
+      "label": "Waiting 1",
+      "progress_percent": 0.0,
+      "state": "waiting",
+      "upload_kib_s": 0
+    },
+    {
+      "download_kib_s": 0,
+      "eta_seconds": null,
+      "label": "Waiting 2",
+      "progress_percent": 0.0,
+      "state": "waiting",
+      "upload_kib_s": 0
+    },
+    {
+      "download_kib_s": 0,
+      "eta_seconds": null,
+      "label": "Waiting 3",
+      "progress_percent": 0.0,
+      "state": "waiting",
+      "upload_kib_s": 0
+    }
+  ]
 }
