@@ -1,18 +1,35 @@
 {
-  "published_utc": "2026-12-15T07:15:02Z",
+  "published_utc": "2026-12-15T07:20:02Z",
   "schema_version": 1,
-  "snapshot_utc": "2026-12-15T07:15:02Z",
+  "snapshot_utc": "2026-12-15T07:20:02Z",
   "speeds": {
-    "download_kib_s": 0,
-    "upload_kib_s": 3669
+    "download_kib_s": 50935,
+    "upload_kib_s": 2681
   },
   "totals": {
     "completed": 131,
-    "downloading": 0,
-    "incomplete": 0,
+    "downloading": 2,
+    "incomplete": 2,
     "queued": 0,
     "seeding": 129,
-    "total": 131
+    "total": 133
   },
-  "transfers": []
+  "transfers": [
+    {
+      "download_kib_s": 29674,
+      "eta_seconds": 928,
+      "label": "Downloading 1",
+      "progress_percent": 7.3,
+      "state": "downloading",
+      "upload_kib_s": 159
+    },
+    {
+      "download_kib_s": 21260,
+      "eta_seconds": 1174,
+      "label": "Downloading 2",
+      "progress_percent": 4.5,
+      "state": "downloading",
+      "upload_kib_s": 21
+    }
+  ]
 }
