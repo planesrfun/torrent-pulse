@@ -1,10 +1,10 @@
 {
-  "published_utc": "2026-12-21T08:00:03Z",
+  "published_utc": "2026-12-21T08:05:02Z",
   "schema_version": 1,
-  "snapshot_utc": "2026-12-21T08:00:03Z",
+  "snapshot_utc": "2026-12-21T08:05:02Z",
   "speeds": {
-    "download_kib_s": 3612,
-    "upload_kib_s": 6880
+    "download_kib_s": 2583,
+    "upload_kib_s": 8417
   },
   "totals": {
     "completed": 133,
@@ -16,12 +16,12 @@
   },
   "transfers": [
     {
-      "download_kib_s": 3612,
-      "eta_seconds": 2089,
+      "download_kib_s": 2583,
+      "eta_seconds": 2135,
       "label": "Downloading 1",
-      "progress_percent": 6.8,
+      "progress_percent": 17.6,
       "state": "downloading",
-      "upload_kib_s": 6162
+      "upload_kib_s": 7091
     }
   ]
 }
