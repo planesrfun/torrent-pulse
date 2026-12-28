@@ -1,18 +1,18 @@
 {
-  "published_utc": "2026-12-28T10:00:02Z",
+  "published_utc": "2026-12-28T10:05:02Z",
   "schema_version": 1,
-  "snapshot_utc": "2026-12-28T10:00:02Z",
+  "snapshot_utc": "2026-12-28T10:05:02Z",
   "speeds": {
     "download_kib_s": 0,
-    "upload_kib_s": 167
+    "upload_kib_s": 859
   },
   "totals": {
-    "completed": 136,
+    "completed": 137,
     "downloading": 0,
     "incomplete": 0,
     "queued": 0,
-    "seeding": 134,
-    "total": 136
+    "seeding": 135,
+    "total": 137
   },
   "transfers": []
 }
